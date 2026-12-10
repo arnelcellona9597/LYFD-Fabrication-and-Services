@@ -7,6 +7,11 @@
  */
 // Slider photos: [file, tag, title, alt]. Add/remove slides by duplicating a slide group in the editor.
 $slides = array(
+	array( 'lyfd-new-modern-kitchen.webp',    'Full Kitchens',    'Modern Commercial Kitchen',    'Modern stainless steel commercial kitchen with island tables fabricated by LYFD' ),
+	array( 'lyfd-new-island-chillers.webp',   'Full Kitchens',    'Island & Upright Chillers',    'Stainless steel island table beside upright chillers' ),
+	array( 'lyfd-new-four-burner-range.webp', 'Cooking Stations', 'Four-Burner Range',            'Four-burner range with oven' ),
+	array( 'lyfd-new-cabinets-hood.webp',     'Hoods & Exhaust',  'Wall Cabinets with Hood',      'Stainless steel wall cabinets beside an exhaust hood' ),
+	array( 'lyfd-new-five-tier-shelving.webp','Full Kitchens',    'Five-Tier Shelving',           'Five-tier stainless steel shelving rack' ),
 	array( 'full-kitchen-hall.webp',          'Full Kitchens',    'Complete Kitchen Fit-Out',     'Complete stainless steel commercial kitchen fit-out fabricated by LYFD' ),
 	array( 'triple-sink-table.webp',          'Counters & Sinks', 'Triple-Sink Work Table',       'Stainless steel triple-sink work table with shelving' ),
 	array( 'three-burner-wok-range.webp',     'Cooking Stations', 'Three-Burner Wok Range',       'Heavy-duty stainless steel three-burner wok range' ),
@@ -24,7 +29,7 @@ $slides = array(
 <?php foreach ( $slides as $sl ) : ?>
 <!-- wp:group {"className":"lyfd-slide","layout":{"type":"default"}} -->
 <div class="wp-block-group lyfd-slide"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo lyfd_img( $sl[0] ); ?>" alt="<?php echo esc_attr( $sl[3] ); ?>"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo lyfd_gallery_img( $sl[0] ); ?>" alt="<?php echo esc_attr( $sl[3] ); ?>"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"lyfd-slide__meta","layout":{"type":"default"}} -->
@@ -63,7 +68,15 @@ $slides = array(
 
 <!-- wp:paragraph {"className":"lyfd-reveal"} -->
 <p class="lyfd-reveal"><strong>Our core values:</strong> Philosophy, Excellence, Integrity, Team Work, Loyalty and Concern for People.</p>
-<!-- /wp:paragraph --></div>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="wp-block-buttons lyfd-profile-dl lyfd-reveal"><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo lyfd_profile_url(); ?>" download="LYFD-Company-Profile.pdf">Download Company Profile (PDF)</a></div></div>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="lyfd-more-docs lyfd-reveal">Also download: <a href="<?php echo lyfd_doc_url( 'LYFD-2D-Brochure.pdf', 'lyfd-2d-brochure' ); ?>" download="LYFD-2D-Brochure.pdf">2D Brochure (PDF)</a> <a href="<?php echo lyfd_doc_url( 'LYFD-Brochure-Front-Page.docx', 'lyfd-brochure-front-page' ); ?>" download="LYFD-Brochure-Front-Page.docx">Brochure Front Page (Word)</a></p>
+<!-- /wp:html --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 

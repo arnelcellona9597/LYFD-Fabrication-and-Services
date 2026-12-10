@@ -36,6 +36,7 @@ add_action(
 			</div>
 			<div class="lyfd-menu-extra">
 				<a class="lyfd-menu-extra__book" href="<?php echo esc_url( home_url( '/#book' ) ); ?>"><span>Book a Visit</span></a>
+				<a class="lyfd-menu-extra__dl" href="<?php echo lyfd_profile_url(); ?>" download="LYFD-Company-Profile.pdf">Download Company Profile</a>
 				<p class="lyfd-menu-extra__label">Get in touch</p>
 				<a class="lyfd-menu-extra__line" href="tel:+639330648606">0933 064 8606</a>
 				<a class="lyfd-menu-extra__line" href="mailto:info@lyfdfab.com">info@lyfdfab.com</a>

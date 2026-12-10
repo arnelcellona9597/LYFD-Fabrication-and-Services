@@ -32,6 +32,10 @@ $contact  = esc_url( home_url( '/#contact' ) );
 <!-- wp:navigation-link {"label":"Contact","type":"custom","url":"<?php echo $contact; ?>","kind":"custom","isTopLevelLink":true} /-->
 <!-- /wp:navigation -->
 
+<!-- wp:html -->
+<div class="wp-block-buttons lyfd-header__cta lyfd-header__dl"><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo lyfd_profile_url(); ?>" download="LYFD-Company-Profile.pdf" aria-label="Download Company Profile (PDF)"><span class="lyfd-header__dl-word">Download </span>Company Profile</a></div></div>
+<!-- /wp:html -->
+
 <!-- wp:buttons {"className":"lyfd-header__cta"} -->
 <div class="wp-block-buttons lyfd-header__cta"><!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo $book; ?>">Book a Visit</a></div>

@@ -66,6 +66,18 @@ $msg      = esc_url( lyfd_messenger_url() );
 
 <!-- wp:list-item -->
 <li><a href="<?php echo $contact; ?>">Contact</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="<?php echo lyfd_profile_url(); ?>" download="LYFD-Company-Profile.pdf">Company Profile (PDF)</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="<?php echo lyfd_doc_url( 'LYFD-2D-Brochure.pdf', 'lyfd-2d-brochure' ); ?>" download="LYFD-2D-Brochure.pdf">2D Brochure (PDF)</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="<?php echo lyfd_doc_url( 'LYFD-Brochure-Front-Page.docx', 'lyfd-brochure-front-page' ); ?>" download="LYFD-Brochure-Front-Page.docx">Brochure Front Page (Word)</a></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:column -->

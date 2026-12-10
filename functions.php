@@ -120,3 +120,36 @@ function lyfd_img( $file ) {
 	return esc_url( wp_make_link_relative( get_theme_file_uri( 'assets/images/' . ltrim( $file, '/' ) ) ) );
 }
 
+/**
+ * Root-relative URL of a downloadable document in assets/docs.
+ * Uses the copy shipped with the theme; if that file is absent (hosts with a small theme
+ * upload limit), falls back to the Media Library upload with the given slug.
+ */
+function lyfd_doc_url( $file, $slug ) {
+	$path = 'assets/docs/' . $file;
+	$url  = get_theme_file_uri( $path );
+	if ( ! file_exists( get_theme_file_path( $path ) ) ) {
+		$media = get_page_by_path( $slug, OBJECT, 'attachment' );
+		if ( $media ) {
+			$url = wp_get_attachment_url( $media->ID );
+		}
+	}
+	return esc_url( wp_make_link_relative( $url ) );
+}
+
+/**
+ * Root-relative URL of a gallery photo: the theme copy in assets/images, or, where the
+ * host's upload limit kept it out of the theme, the Media Library upload with the same slug.
+ */
+function lyfd_gallery_img( $file ) {
+	if ( file_exists( get_theme_file_path( 'assets/images/' . $file ) ) ) {
+		return lyfd_img( $file );
+	}
+	$media = get_page_by_path( sanitize_title( pathinfo( $file, PATHINFO_FILENAME ) ), OBJECT, 'attachment' );
+	return $media ? esc_url( wp_make_link_relative( wp_get_attachment_url( $media->ID ) ) ) : lyfd_img( $file );
+}
+
+function lyfd_profile_url() {
+	return lyfd_doc_url( 'LYFD-Company-Profile.pdf', 'lyfd-company-profile' );
+}
+

@@ -195,6 +195,16 @@ body.admin-bar:not(.editor-styles-wrapper) .lyfd-header { top: 32px; }
 
 .lyfd-header__cta { margin: 0; }
 .lyfd-header__cta .wp-block-button__link { padding: 0.85em 1.7em; font-size: 0.72rem; }
+.lyfd-header__dl .wp-block-button__link { display: inline-block; white-space: nowrap; }
+@media (max-width: 1280px) {
+	.lyfd-header__dl-word { display: none; }
+	.lyfd-header__right { gap: 16px; }
+	.lyfd-header__cta .wp-block-button__link { padding-inline: 1.1em; white-space: nowrap; }
+}
+@media (min-width: 783px) and (max-width: 1000px) {
+	.lyfd-header .lyfd-brand__name { display: none; }
+	.lyfd-header__cta .wp-block-button__link { padding-inline: 0.8em; letter-spacing: 0.08em; }
+}
 
 /* mobile overlay menu */
 .lyfd-nav .wp-block-navigation__responsive-container-open,
@@ -588,6 +598,9 @@ body.admin-bar:not(.editor-styles-wrapper) .lyfd-header { top: 32px; }
 .lyfd-about__cols { gap: clamp(36px, 5vw, 72px); margin-bottom: clamp(60px, 8vw, 110px); align-items: center; }
 .lyfd-about__cols .wp-block-column > * { margin-block: 0 1.4rem; }
 .lyfd-about__cols .wp-block-column > :last-child { margin-bottom: 0; }
+.lyfd-profile-dl .wp-block-button__link { display: inline-block; text-align: center; max-width: 100%; }
+.lyfd-more-docs { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.95rem; }
+.lyfd-more-docs a { text-decoration: underline; text-underline-offset: 4px; }
 
 .wp-block-image.is-style-lyfd-frame {
 	position: relative;
@@ -1604,6 +1617,7 @@ html.has-modal-open .lyfd-fab { opacity: 0 !important; pointer-events: none; tra
 	box-shadow: 0 16px 40px -14px rgba(30, 214, 210, 0.7);
 }
 .lyfd-menu-extra__book::after { content: ""; position: absolute; top: -10%; left: -80%; width: 50%; height: 120%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.6), transparent); transform: skewX(-22deg); animation: lyfd-menu-sheen 3.2s ease-in-out 1.4s infinite; }
+.lyfd-menu-extra__dl { display: block; margin-bottom: 12px; text-align: center; padding: 14px 16px; border: 1px solid var(--lyfd-teal); color: var(--lyfd-teal) !important; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
 .lyfd-menu-extra__label { margin: 0; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--lyfd-teal); }
 .lyfd-menu-extra__line { font-size: 1.15rem; font-weight: 600; font-style: normal; text-transform: none; letter-spacing: 0.01em; color: #fff !important; transition: color 0.3s ease, transform 0.4s var(--lyfd-ease); }
 .lyfd-menu-extra__line:hover { color: var(--lyfd-teal) !important; transform: translateX(6px); }
