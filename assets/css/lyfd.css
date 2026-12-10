@@ -1665,8 +1665,8 @@ html.has-modal-open .lyfd-fab { opacity: 0 !important; pointer-events: none; tra
 .lyfd-slider__track::-webkit-scrollbar { display: none; }
 .lyfd-slider__track:focus-visible { outline: 1px solid var(--lyfd-teal); outline-offset: 6px; }
 .lyfd-slide { position: relative; flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: center; scroll-snap-stop: always; box-sizing: border-box; }
-.lyfd-slide > .wp-block-image { margin: 0; padding: 10px; background: var(--wp--preset--gradient--brushed-steel, linear-gradient(135deg, #f5f8f9, #8d9ba2)); box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.08); }
-.lyfd-slide > .wp-block-image img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.lyfd-slide .wp-block-image { margin: 0; padding: 10px; background: var(--wp--preset--gradient--brushed-steel, linear-gradient(135deg, #f5f8f9, #8d9ba2)); box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.08); }
+.lyfd-slide .wp-block-image img { display: block; height: auto; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .lyfd-slide__meta {
 	position: absolute;
 	left: 10px;
@@ -1734,7 +1734,7 @@ html.has-modal-open .lyfd-fab { opacity: 0 !important; pointer-events: none; tra
 .lyfd-about__cols .lyfd-title { font-size: clamp(1.8rem, 3.2vw, 3rem); }
 .lyfd-slide__meta { padding: 90px 28px 26px; }
 .lyfd-slide__meta .lyfd-product__title { font-size: clamp(1.15rem, 1.9vw, 1.6rem) !important; }
-@media (min-width: 783px) { .lyfd-slide > .wp-block-image { padding: 12px; } .lyfd-slide__meta { left: 12px; right: 12px; bottom: 12px; } .lyfd-slider__progress { left: 12px; right: 12px; top: 12px; } }
+@media (min-width: 783px) { .lyfd-slide .wp-block-image { padding: 12px; } .lyfd-slide__meta { left: 12px; right: 12px; bottom: 12px; } .lyfd-slider__progress { left: 12px; right: 12px; top: 12px; } }
 
 /* at the very bottom of the page the footer's own Top button / social links take over from the floating Messenger button */
 html.lyfd-at-end .lyfd-fab { opacity: 0 !important; pointer-events: none; transform: translateY(24px) !important; animation: none; }
